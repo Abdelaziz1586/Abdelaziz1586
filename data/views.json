@@ -1,7 +1,7 @@
 {
   "total": 22,
   "uniques": 3,
-  "lastSeenDate": "2026-12-10",
+  "lastSeenDate": "2026-12-11",
   "byDate": {
     "2026-07-14": {
       "count": 0,
@@ -592,6 +592,10 @@
       "uniques": 0
     },
     "2026-12-08": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-09": {
       "count": 0,
       "uniques": 0
     }
